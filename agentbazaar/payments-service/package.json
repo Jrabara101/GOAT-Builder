@@ -1,0 +1,26 @@
+{
+  "name": "agentbazaar-payments-service",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Node microservice wrapping @goatnetwork/agentkit to give the AgentBazaar Laravel backend real x402 payments and ERC-8004 identity on GOAT Network.",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@goatnetwork/agentkit": "^0.2.3",
+    "dotenv": "^16.4.5",
+    "ethers": "^6.15.0",
+    "express": "^4.21.2",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
